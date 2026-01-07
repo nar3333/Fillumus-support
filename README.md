@@ -22,7 +22,7 @@ All data is stored locally on your device. No account required, no internet conn
 ## Requirements
 
 - iOS 17.0 or later
-- iPhone, iPad, or Mac (Apple Silicon)
+- iPhone, iPad(for iOS), or Mac (Apple Silicon for iOS)
 
 ## Installation
 
