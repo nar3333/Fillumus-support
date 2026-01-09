@@ -46,7 +46,7 @@ Your data stays on your device. Fillumus does not collect, transmit, or store an
 
 ## Support
 
-Having issues or suggestions? Contact us at: **support@fillumus.app**
+Having issues or suggestions? Contact us at: **narek.ghukasyan333@gmail.com**
 
 ## License
 
